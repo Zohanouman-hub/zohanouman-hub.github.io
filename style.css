@@ -601,3 +601,75 @@ h2 { font-size: clamp(2.7rem,5vw,4.15rem); margin-bottom: 0; }
         animation: none;
     }
 }
+/* My Journey scroll animation */
+
+.timeline-item.reveal-ready {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.timeline-item.reveal-ready.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .timeline-item.reveal-ready {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+/* Project cards scroll animation */
+
+.project-card.card-reveal {
+    opacity: 0;
+    transform: translateY(45px) scale(0.97);
+
+    transition:
+        opacity 0.9s ease,
+        transform 0.9s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.project-card.card-reveal.card-visible,
+.project-card.card-reveal:focus-within {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-card.card-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+/* Elegant project card hover effect */
+
+.project-card:hover,
+.project-card.card-reveal.card-visible:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(53, 43, 38, 0.10);
+    border-color: #c9ab87;
+}
+
+.project-image img {
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-card:hover,
+    .project-card.card-reveal.card-visible:hover,
+    .project-card:hover .project-image img {
+        transform: none;
+    }
+}

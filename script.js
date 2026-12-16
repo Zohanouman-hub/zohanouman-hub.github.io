@@ -63,3 +63,142 @@ function updateActiveNav() {
 window.addEventListener('scroll', updateActiveNav, { passive: true });
 window.addEventListener('resize', updateActiveNav);
 updateActiveNav();
+// Reveal work experiences while scrolling
+
+const journeyItems = document.querySelectorAll('.timeline-item');
+
+if (
+    'IntersectionObserver' in window &&
+    !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+) {
+    const journeyObserver = new IntersectionObserver((entries) => {
+        const visibleItems = entries
+            .filter(entry => entry.isIntersecting)
+            .sort((a, b) =>
+                a.boundingClientRect.top - b.boundingClientRect.top
+            );
+
+        visibleItems.forEach((entry, index) => {
+            setTimeout(() => {
+                entry.target.classList.add('revealed');
+            }, index * 150);
+
+            journeyObserver.unobserve(entry.target);
+        });
+    }, {
+        threshold: 0.2
+    });
+
+    journeyItems.forEach(item => {
+        item.classList.add('reveal-ready');
+        journeyObserver.observe(item);
+    });
+}
+// Staggered project card entrance
+
+const projectRevealCards =
+    document.querySelectorAll('.project-card');
+
+if (
+    'IntersectionObserver' in window &&
+    !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+) {
+    const cardObserver = new IntersectionObserver((entries) => {
+        const visibleCards = entries
+            .filter(entry => entry.isIntersecting)
+            .sort((a, b) =>
+                a.boundingClientRect.left -
+                b.boundingClientRect.left
+            );
+
+        visibleCards.forEach((entry, index) => {
+            setTimeout(() => {
+                entry.target.classList.add('card-visible');
+            }, index * 180);
+
+            cardObserver.unobserve(entry.target);
+        });
+    }, {
+        threshold: 0.12
+    });
+
+    projectRevealCards.forEach(card => {
+        card.classList.add('card-reveal');
+        cardObserver.observe(card);
+    });
+}
+// Interactive 3D cube with mouse movement
+
+(() => {
+    const cubeArea = document.querySelector('.data-art');
+    const cube = document.querySelector('.data-cube');
+
+    if (!cubeArea || !cube) return;
+
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        return;
+    }
+
+    cube.style.animation = 'none';
+
+    let rotationX = -22;
+    let rotationY = 35;
+
+    let targetX = -22;
+    let targetY = 35;
+
+    let baseRotation = 35;
+    let isHovering = false;
+
+    cubeArea.addEventListener('pointerenter', () => {
+        isHovering = true;
+        baseRotation = rotationY;
+    });
+
+    cubeArea.addEventListener('pointermove', (event) => {
+        const rect = cubeArea.getBoundingClientRect();
+
+        const mouseX =
+            ((event.clientX - rect.left) / rect.width - 0.5) * 2;
+
+        const mouseY =
+            ((event.clientY - rect.top) / rect.height - 0.5) * 2;
+
+        targetY = baseRotation + mouseX * 120;
+        targetX = -22 - mouseY * 60;
+    });
+
+    cubeArea.addEventListener('pointerleave', () => {
+        isHovering = false;
+        targetX = -22;
+        targetY = rotationY;
+    });
+
+    let previousTime = 0;
+
+    function rotateCube(time) {
+        const delta = previousTime
+            ? Math.min((time - previousTime) / 1000, 0.05)
+            : 0;
+
+        previousTime = time;
+
+        if (!isHovering) {
+            targetY += 18 * delta;
+        }
+
+        const smoothing = 1 - Math.exp(-7 * delta);
+
+        rotationX += (targetX - rotationX) * smoothing;
+        rotationY += (targetY - rotationY) * smoothing;
+
+        cube.style.transform = `
+            rotateX(${rotationX}deg)
+            rotateY(${rotationY}deg)
+        `;
+
+        requestAnimationFrame(rotateCube);
+    }
+
+    requestAnimationFrame(rotateCube);
+})();
