@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zoha Nouman's portfolio of business analytics, AI, data visualization and storytelling projects.">
+  <meta name="theme-color" content="#f8f6f0">
+  <title>Zoha Nouman | Data &amp; Analytics Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand" aria-label="Zoha Nouman, home">ZN<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">☰</span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#journey" class="nav-link">My Journey</a>
+        <a href="#skills" class="nav-link">Skills &amp; Education</a>
+        <a href="#resume" class="nav-link">Résumé</a>
+        <a href="#contact" class="nav-contact">Let's connect <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HOME -->
+    <section class="hero section-shell" id="home" aria-labelledby="page-title">
+      <div class="hero-content">
+        <p class="kicker"><span class="kicker-line"></span> Ontario Tech University · MBAI</p>
+        <h1 id="page-title">
+    Hi, I'm<br>
+    <span class="name-float">
+        Zoha <em>Nouman.</em>
+    </span>
+</h1>
+        <p class="hero-role">Aspiring Data Analyst &amp; Data Storyteller</p>
+        <p class="hero-description">With a background in marketing and a growing passion for data, I'm interested in uncovering patterns, telling meaningful stories and turning insights into better business decisions.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="assets/docs/Zoha_Resume.pdf" download="Zoha Resume.pdf">Download résumé <span aria-hidden="true">↓</span></a>
+        </div>
+        <a class="hero-location" href="#skills"><span class="location-dot" aria-hidden="true"></span> Based in Ontario, Canada</a>
+      </div>
+      <div <div class="data-art">
+    <div class="data-art-stage">
+        <div class="data-halo"></div>
+        <div class="data-orbit orbit-one"></div>
+        <div class="data-orbit orbit-two"></div>
+
+        <div class="data-cube">
+            <div class="data-face face-front"></div>
+            <div class="data-face face-back"></div>
+            <div class="data-face face-left"></div>
+            <div class="data-face face-right"></div>
+            <div class="data-face face-top"></div>
+            <div class="data-face face-bottom"></div>
+            <div class="data-core"></div>
+        </div>
+
+        <div class="data-shadow"></div>
+    </div>
+
+    <div class="data-label label-one">
+        <span></span> Business Analytics
+    </div>
+
+    <div class="data-label label-two">
+        <span></span> Artificial Intelligence
+    </div>
+
+    <div class="data-label label-three">
+        <span></span> Data Visualization
+        <br>&amp; Storytelling
+    </div>
+</div>
+    </section>
+    <div class="hero-divider section-shell"></div>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section-shell projects-section" aria-labelledby="projects-heading">
+      <div class="section-heading project-heading">
+        <div>
+          <p class="kicker">Portfolio</p>
+          <h2 id="projects-heading">Selected <em>Projects</em></h2>
+        </div>
+        <p>From exploratory analysis to human-centred visual stories, each project reflects a different way of working with data.</p>
+      </div>
+
+      <div class="projects-filter" aria-label="Filter projects">
+        <div class="filter-buttons">
+          <button class="filter-button is-selected" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-filter="analytics" aria-pressed="false">Data and Analytics</button>
+          <button class="filter-button" type="button" data-filter="visualization" aria-pressed="false">Visualization</button>
+        </div>
+        <p id="project-count" class="project-count" aria-live="polite">5 projects</p>
+      </div>
+
+      <div class="project-grid" id="project-grid">
+        <!-- JOHN SNOW -->
+        <article class="project-card" id="project-snow" data-category="visualization">
+          <div class="project-image">
+            <img src="assets/images/john-snow-map.webp" alt="John Snow project: actual heatmap showing concentrations of cholera deaths in Soho">
+          </div>
+          <div class="project-content">
+            <p class="project-type">Interactive map · Redesign</p>
+            <h3>John Snow Cholera Map Redesign</h3>
+            <p>Explored the geographical patterns of 489 recorded cholera deaths through interactive maps, a density heatmap and a time-series chart. The redesign makes a historical public-health story easier to understand.</p>
+            <p class="project-tools">Python · Google Colab · Spatial visualization</p>
+            <div class="project-links">
+              <a class="project-link primary-link" href="https://colab.research.google.com/drive/1P3dM2A5upLq3JakONYR8OKn5jJNjhanu?usp=sharing" target="_blank" rel="noopener noreferrer">View Colab notebook <span aria-hidden="true">→</span></a>
+              <a class="project-link" href="assets/docs/John_Snow_Cholera_Map_Redesign.pdf" target="_blank" rel="noopener">View project report <span aria-hidden="true">→</span></a>
+              <details class="project-resources">
+                <summary>Datasets &amp; source</summary>
+                <div class="resource-links">
+                  <a href="https://drive.google.com/file/d/132hrHKe8YBPKPlooJcsgxGIFmQGvPldm/view?usp=sharing" target="_blank" rel="noopener noreferrer">deaths.csv <span aria-hidden="true">→</span></a>
+                  <a href="https://drive.google.com/file/d/1PT5edrc9RV0tNQS21J_wSGeflbP5KP2l/view?usp=sharing" target="_blank" rel="noopener noreferrer">pumps.csv <span aria-hidden="true">→</span></a>
+                  <a href="https://www.rcseng.ac.uk/library-and-publications/library/blog/mapping-disease-john-snow-and-cholera/" target="_blank" rel="noopener noreferrer">Historical source <span aria-hidden="true">→</span></a>
+                </div>
+              </details>
+            </div>
+          </div>
+        </article>
+
+        <!-- DRT -->
+        <article class="project-card" id="project-drt" data-category="analytics">
+          <div class="project-image">
+            <img src="assets/images/durham-transit.webp" alt="Actual DRT presentation slide comparing prediction models and showing the team's 20 percent lower average prediction error">
+          </div>
+          <div class="project-content">
+            <p class="project-type">Predictive analytics · Business analytics</p>
+            <h3>Where Are DRT's Missing Riders?</h3>
+            <p>Our team used transit and census data across 1,004 Durham neighbourhoods to explore ridership. A random forest model reduced average prediction error by 20% compared with the baseline.</p>
+            <p class="project-tools">Predictive modeling · Data analysis · Transit</p>
+            <div class="project-links">
+              <a class="project-link primary-link" href="https://docs.google.com/presentation/d/12yxE8QVlpw0YzSwXUIT3KFHVPW98rhCu/edit?usp=sharing&amp;ouid=113897652488187982882&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">View presentation <span aria-hidden="true">→</span></a>
+              <a class="project-link" href="https://drive.google.com/file/d/1sU2PbsKyUlGyFdJI51luxOiyAmwl9vMD/view?usp=sharing" target="_blank" rel="noopener noreferrer">View final report <span aria-hidden="true">→</span></a>
+              <a class="project-link" href="https://drive.google.com/file/d/1JZw3KDWEdQXzhbyhdKrtyr2T5tJeUJ5Q/view?usp=sharing" target="_blank" rel="noopener noreferrer">View project proposal <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- WHO POWERS THE FUTURE -->
+        <article class="project-card" id="project-energy" data-category="visualization">
+          <div class="project-image">
+            <img src="assets/images/who-powers-the-future.webp" alt="Actual Who Powers the Future project webpage showing nuclear facilities and the project title">
+          </div>
+          <div class="project-content">
+            <p class="project-type">Interactive data storytelling</p>
+            <h3>Who Powers the Future?</h3>
+            <p>An interactive story exploring the relationship between AI-driven electricity demand, new nuclear energy development and employment opportunities in Durham Region.</p>
+            <p class="project-contribution"><strong>My contribution:</strong> Ideation, brainstorming and initial storytelling direction using Miro.</p>
+            <p class="project-tools">Miro · Team Datavengers · Data storytelling</p>
+            <div class="project-links">
+              <a class="project-link primary-link" href="https://who-powers-the-future.vercel.app/" target="_blank" rel="noopener noreferrer">View live project <span aria-hidden="true">→</span></a>
+              <a class="project-link" href="https://miro.com/app/board/uXjVHoMdZg0=/?share_link_id=515676839945" target="_blank" rel="noopener noreferrer">View ideation board <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- FAN MAZE -->
+        <article class="project-card" id="project-fan" data-category="visualization">
+          <div class="project-image project-image-infographic">
+            <img src="assets/images/fan-maze.webp" alt="Actual Fan Maze infographic, beginning with the cost of supporting a hockey team and ticket prices">
+          </div>
+          <div class="project-content">
+            <p class="project-type">Infographic · Human-centred story</p>
+            <h3>The Fan Maze: What Does It Cost You to Cheer?</h3>
+            <p>A visual journey following a Leafs fan through the cost of tickets, jerseys and watching hockey at home. The project uses price comparisons to show what fandom can cost.</p>
+            <p class="project-tools">Canva · Data storytelling · Price comparisons</p>
+            <div class="project-links">
+              <a class="project-link primary-link" href="assets/docs/Fan_Maze_Infographic.pdf" target="_blank" rel="noopener">View infographic <span aria-hidden="true">→</span></a>
+              <details class="project-resources">
+                <summary>View design iterations</summary>
+                <div class="resource-links">
+                  <a href="assets/docs/Fan_Maze_Iteration_1.pdf" target="_blank" rel="noopener">Iteration 1 — Initial planning <span aria-hidden="true">→</span></a>
+                  <a href="assets/docs/Fan_Maze_Iteration_2.pdf" target="_blank" rel="noopener">Iteration 2 — Design development <span aria-hidden="true">→</span></a>
+                  <a href="assets/docs/Fan_Maze_Iteration_3.pdf" target="_blank" rel="noopener">Iteration 3 — Final infographic <span aria-hidden="true">→</span></a>
+                </div>
+              </details>
+            </div>
+          </div>
+        </article>
+
+        <!-- TIME SERIES -->
+        <article class="project-card" id="project-sales" data-category="analytics">
+          <!-- This is a typographic cover, not a chart or fabricated analysis screenshot. -->
+          <div class="project-image text-cover">
+            <div class="text-cover-content">
+              <p>Business analytics</p>
+              <strong>Time Series<br>Analysis of<br><em>Sales Data.</em></strong>
+              <span>Analysis notebook · Final report</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <p class="project-type">Forecasting · Business analytics</p>
+            <h3>Time Series Analysis of Sales Data</h3>
+            <p>A collaborative sales analysis and demand-forecasting project using data visualizations, an analysis notebook and a final report to communicate patterns over time.</p>
+            <p class="project-tools">Python · Time series analysis · Forecasting</p>
+            <div class="project-links">
+              <a class="project-link primary-link" href="https://drive.google.com/file/d/1bA1Y9ZZfBMtYlGafyeRripNWk7grT5b9/view?usp=sharing" target="_blank" rel="noopener noreferrer">View final report <span aria-hidden="true">→</span></a>
+              <a class="project-link" href="https://drive.google.com/file/d/1BW2dkfsFTxUzfM_utcj9k-cgaTzt8s01/view?usp=sharing" target="_blank" rel="noopener noreferrer">View analysis notebook <span aria-hidden="true">→</span></a>
+              <details class="project-resources">
+                <summary>Charts &amp; supporting files</summary>
+                <div class="resource-links">
+                  <a href="https://drive.google.com/file/d/1-cr62aDkXatypCLkXKLsAuYD5VLFjJlr/view?usp=sharing" target="_blank" rel="noopener noreferrer">Project charts <span aria-hidden="true">→</span></a>
+                  <a href="https://drive.google.com/file/d/1fEtbVhJuSOLcqXApKvA5S1Y7E-QPVTa6/view?usp=sharing" target="_blank" rel="noopener noreferrer">Extracted files <span aria-hidden="true">→</span></a>
+                  <a href="https://drive.google.com/file/d/1xzAnsPJ0TgOX5wPKtQPD64LNyTkYpTKw/view?usp=sharing" target="_blank" rel="noopener noreferrer">Demand forecasting materials <span aria-hidden="true">→</span></a>
+                </div>
+              </details>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MY JOURNEY -->
+    <section id="journey" class="journey-section" aria-labelledby="journey-heading">
+      <div class="section-shell journey-layout">
+        <div class="journey-intro">
+          <p class="kicker">Experience</p>
+          <h2 id="journey-heading">My <em>Journey</em></h2>
+          <p>My experience in marketing, sales and customer-facing roles has shaped how I approach business problems. Now I'm building on that foundation with analytics, AI and data storytelling.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <p class="timeline-date">Present</p>
+            <div class="timeline-body"><h3>Sales Associate</h3><p class="timeline-company">Dollarama · Canada</p><p>Support merchandising, product organization and cash management while assisting customers.</p></div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">Mar – Jul 2026</p>
+            <div class="timeline-body"><h3>Retail Sales Associate</h3><p class="timeline-company">Bereket Naturals</p><p>Advised customers on pricing and product selection, maintained displays and replenished stock.</p></div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">Jan – Mar 2026</p>
+            <div class="timeline-body"><h3>Sales Development Representative</h3><p class="timeline-company">Outsearched</p><p>Qualified U.S. leads, conducted discovery calls, booked sales meetings and managed follow-ups.</p></div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">Nov – Dec 2025</p>
+            <div class="timeline-body"><h3>Sales Development Representative</h3><p class="timeline-company">Global Bravo Staffing</p><p>Supported lead qualification and the sales pipeline while maintaining CRM records.</p></div>
+          </article>
+          <article class="timeline-item">
+            <p class="timeline-date">Jul – Aug 2024</p>
+            <div class="timeline-body"><h3>Marketing Intern</h3><p class="timeline-company">Shaigan Pharmaceuticals</p><p>Conducted market research and supported campaign planning, using SAP and IMS data for business analysis.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS & EDUCATION -->
+    <section id="skills" class="section-shell skills-section" aria-labelledby="skills-heading">
+      <div class="section-heading simple-heading">
+        <div><p class="kicker">Skills &amp; education</p><h2 id="skills-heading">Always <em>Learning.</em></h2></div>
+      </div>
+      <div class="skills-layout">
+        <div class="skills-column">
+          <h3 class="column-title">What I work with</h3>
+          <div class="skill-group">
+            <h4>Data Analytics &amp; Programming</h4>
+            <p>Python, Pandas, Matplotlib, Excel, Google Colab, exploratory data analysis and data cleaning</p>
+          </div>
+          <div class="skill-group">
+            <h4>Data Visualization &amp; Storytelling</h4>
+            <p>Tableau, Canva, PowerPoint, Miro, dashboard design and human-centred data storytelling</p>
+          </div>
+          <div class="skill-group">
+            <h4>Forecasting &amp; Predictive Analytics</h4>
+            <p>Time-series analysis, demand forecasting and predictive modeling</p>
+          </div>
+          <div class="skill-group">
+            <h4>Business Systems &amp; Analysis</h4>
+            <p>SAP, IMS data, CRM, market research, campaign planning and performance analysis</p>
+          </div>
+          <div class="skill-group">
+            <h4>Professional Skills</h4>
+            <p>Communication, teamwork, time management, project coordination and customer service</p>
+          </div>
+        </div>
+        <div class="education-column">
+          <h3 class="column-title">Education &amp; learning</h3>
+          <article class="education-card">
+            <p class="education-date">2026 – Present</p>
+            <h4>Master of Business Analytics &amp; Artificial Intelligence</h4>
+            <p class="education-school">Ontario Tech University · Oshawa, Ontario</p>
+            <p class="education-detail">Applied work in business analytics, data visualization and storytelling, programming and data analysis.</p>
+          </article>
+          <article class="education-card">
+            <p class="education-date">2021 – 2025</p>
+            <h4>Bachelor of Business Administration</h4>
+            <p class="education-school">COMSATS University Islamabad · Pakistan</p>
+            <p class="education-detail">Major in Marketing · CGPA: 3.51</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RÉSUMÉ -->
+    <section id="resume" class="section-shell resume-section" aria-labelledby="resume-heading">
+      <div class="resume-panel">
+        <div>
+          <p class="kicker">Résumé</p>
+          <h2 id="resume-heading">My experience <em>at a glance.</em></h2>
+          <p>View or download a copy of my résumé, including my education, professional experience and selected projects.</p>
+        </div>
+        <div class="resume-actions">
+          <a class="button button-primary" href="assets/docs/Zoha_Resume.pdf" download="Zoha Resume.pdf">Download résumé <span aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="assets/docs/Zoha_Resume.pdf" target="_blank" rel="noopener">View PDF <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+      <div class="section-shell contact-layout">
+        <div>
+          <p class="kicker">Get in touch</p>
+          <h2>Let's <em>connect.</em></h2>
+          <p>I'm open to connecting about analytics, AI, data visualization and new learning opportunities.</p>
+        </div>
+        <div class="contact-links">
+          <a class="button contact-email" href="mailto:zoha.noumann@gmail.com">Email me <span aria-hidden="true">→</span></a>
+          <a class="button contact-social" href="https://www.linkedin.com/in/zoha-nouman-b417aa2a4?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">→</span></a>
+          <!-- Replace this disabled button with a GitHub link once your profile is ready. -->
+          <a class="button contact-social"
+   href="https://github.com/Zohanouman-hub"
+   target="_blank"
+   rel="noopener noreferrer">
+    GitHub <span>↗</span>
+</a>
+          <p class="email-address">zoha.noumann@gmail.com</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-inner"><p>© 2026 Zoha Nouman</p><a href="#home">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
